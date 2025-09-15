@@ -1,0 +1,1 @@
+The String Pattern Matching Library (SPML) is a Swift-based library supporting regular expressions and context-free grammers. It is faster than the Swift RegEx Builder DSL and more capable (e.g., supporting CFGs).
